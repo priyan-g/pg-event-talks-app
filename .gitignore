@@ -1,0 +1,37 @@
+# Python / Flask
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+bin/
+lib/
+include/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Flask Instance folder
+instance/
+
+# Environments
+.env
+.flaskenv
+
+# IDE / Editor configuration
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
